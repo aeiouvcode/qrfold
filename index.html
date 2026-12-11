@@ -39,7 +39,7 @@ h1{font-size:clamp(24px,5.4vw,34px);font-weight:800;letter-spacing:-.01em;margin
 .chip{width:30px;height:30px;border-radius:8px;border:2px solid var(--border);cursor:pointer;flex:none}
 .chip.on{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
 input[type=color]{width:38px;height:30px;border:1px solid var(--border);border-radius:8px;padding:2px;background:#fff;cursor:pointer}
-.chk{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--muted);cursor:pointer}
+.chk{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--muted);cursor:pointer;min-height:44px}
 .logoctl{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 #logobtn{padding:8px 14px;border:1px solid var(--border);border-radius:9px;background:#fff;font-size:13px;font-weight:650;cursor:pointer}
 #logoname{font-size:12.5px;color:var(--muted)}
@@ -120,7 +120,7 @@ footer.site{margin-top:48px;text-align:center;color:var(--muted);font-size:12.5p
 <span class="chip" data-fg="#1D4E6B" data-bg="#FFFFFF" style="background:linear-gradient(135deg,#1D4E6B 50%,#fff 50%)" title="Ink blue"></span>
 <input type="color" id="fgc" value="#211D19" title="Code color">
 <input type="color" id="bgc" value="#FFFFFF" title="Background color">
-<span class="chk"><input type="checkbox" id="transparent"> Transparent background</span>
+<label class="chk"><input type="checkbox" id="transparent"> Transparent background</label>
 </div></div>
 
 <div class="fld"><label>Logo (optional)</label>
